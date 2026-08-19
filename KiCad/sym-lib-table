@@ -1,0 +1,6 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "TI MSPMO") (type "Legacy") (uri "${KICAD_USER_TEMPLATE_DIR}/default/default/test/L298N/TI MSPMO/.history/TI MSPMO.kicad_sym") (options "") (descr "") (disabled) (hidden))
+	(lib (name "TI MSPMO1") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/TI MSPMO.kicad_sym") (options "") (descr ""))
+	(lib (name "MSPM0") (type "KiCad") (uri "${KICAD_USER_TEMPLATE_DIR}/default/default/test/L298N/TI MSPMO/MSPM0.kicad_sym") (options "") (descr ""))
+)
